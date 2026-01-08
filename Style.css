@@ -1,0 +1,113 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0; 
+}
+
+/* Header */
+.header-bg {
+    background-color: #add8e6; 
+    padding: 10px;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.logo {
+    width: 90px; 
+    height: auto;
+    margin-right: 5px;
+    margin-left: 100px;
+}
+
+.header-text {
+    flex-grow: 1;
+    text-align: center; 
+    margin-right: 100px; 
+}
+
+.header-text h1 {
+    margin: 0;
+    font-size: 24px; 
+}
+
+/* Sub */
+.sidebar-title {
+    font-weight: bold;
+    text-align: center;
+    margin: 15px 0; 
+}
+
+
+.menu-box {
+    background-color: #d91e36;
+    padding: 5px; 
+    margin-right: 10px;
+    margin-left: 10px;
+    
+}
+
+.menu-item {
+    text-align: center;
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    font-size: 13px;
+    
+}
+
+hr{
+    margin-top: -5px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+
+/* Main */
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    height: 100vh;          
+    background-color: #f9f9f9;
+}
+
+.form-group {
+    margin-bottom: 10px;
+}
+
+label {
+    display: inline-block;
+    width: 80px; 
+}
+
+input[type="text"], textarea {
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+.btn-submit {
+    background-color: #4CAF50; 
+    color: white;
+    border: none;
+    padding: 10px 80px;
+    cursor: pointer;
+    border-radius: 4px;
+    display: block;
+    margin: 20px auto 0 auto;
+}
+
+/* Footer */
+.footer-bg {
+    background-color: #add8e6;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+}
